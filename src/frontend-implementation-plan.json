@@ -1,0 +1,115 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Lylaex Anarchy landing page (live status + Discord CTA)",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Implement a mobile-friendly landing page with the exact header text “Lylaex Anarchy” and a cafe/beige futuristic theme with subtle glow accents.",
+      "acceptanceCriteria": [
+        "On mobile widths (~375px), the header and primary content fit without horizontal scrolling and remain readable.",
+        "The design uses a cafe/beige palette with futuristic styling cues (typography, surfaces, borders) and subtle glow accents (not overly bright).",
+        "The main page title/header displays exactly: \"Lylaex Anarchy\"."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Create global styles and theme tokens to achieve a cafe/beige futuristic look with subtle glow accents (via Tailwind utilities and CSS variables). Ensure the page background and typography remain readable on mobile. (Stack constraint: Tailwind + shadcn/ui composition)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the landing page structure and hero header displaying exactly “Lylaex Anarchy”, using responsive Tailwind layout and shadcn/ui composed surfaces (e.g., Card-like sections). Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Add a prominent Discord Server button labeled “//lylaex” linking to the provided Discord invite and opening safely in a new tab.",
+      "acceptanceCriteria": [
+        "A visible button labeled exactly \"//lylaex\" is present on the landing page.",
+        "Clicking the button opens https://discord.gg/kSVqG6Pqfa in a new tab/window."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add a clear call-to-action area containing a prominent shadcn/ui Button labeled exactly “//lylaex”, linking to https://discord.gg/kSVqG6Pqfa with safe new-tab behavior (target + rel). Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Display static server details (player cap, CrossPlay, Bedrock port) on the landing page.",
+      "acceptanceCriteria": [
+        "The page shows all three details as readable text: up to 900 players, CrossPlay Available, and Bedrock port 25246."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add a server details panel/section that lists: “Up to 900 players”, “CrossPlay Available”, and “Bedrock port: 25246”, styled for quick scanning (e.g., a shadcn/ui Card-like container and compact rows). Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Fetch and display live server status and stats from the provided API with loading/error/offline states and periodic refresh.",
+      "acceptanceCriteria": [
+        "The UI shows a loading state while the status request is in-flight.",
+        "If the API request fails, the UI shows an error state (without breaking the rest of the page).",
+        "When the API indicates the server is offline/unreachable, the UI clearly reflects an offline status.",
+        "When the API indicates online status, the UI displays live player count (online players) and relevant online stats provided by the API response.",
+        "The live stats automatically refresh on an interval (e.g., every 30–60 seconds) without requiring a page reload."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useServerStatus.ts",
+          "operation": "create",
+          "description": "Create a React Query hook that fetches from https://api.mcsrvstat.us/2/lylaex.pikz.online:25246, normalizes key fields (online/offline, player counts, notable stats), and enables periodic refresh (30–60s) with sensible caching/retry behavior."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add a live status panel that uses the React Query hook to render loading, error, offline, and online states, including live player count and relevant stats exposed by the API response, without breaking the rest of the page."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add a polished, scan-friendly layout: hero/title, live status panel, server details panel, and CTA area with the Discord button; responsive stacking on mobile.",
+      "acceptanceCriteria": [
+        "The landing page content is grouped into clear sections (hero/title, live status, server details, call-to-action).",
+        "On desktop widths, sections use a balanced layout (e.g., cards/panels) without excessive whitespace; on mobile, they stack vertically."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Compose the page into clearly delineated sections (hero/title, live status, server details, CTA) using a responsive grid/stack layout. Use shadcn/ui composition for consistent panel styling and spacing. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Add and reference the required generated background image asset in the landing page design.",
+      "acceptanceCriteria": [
+        "All generated images are placed in frontend/public/assets/generated.",
+        "The landing page references the generated assets directly from the public path and renders them correctly in the UI."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/anarchy-hero-bg.dim_1600x900.png",
+          "operation": "create",
+          "description": "Add the generated image asset file at frontend/public/assets/generated/anarchy-hero-bg.dim_1600x900.png for the cafe/beige futuristic background with subtle glow and grain."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the generated asset frontend/public/assets/generated/anarchy-hero-bg.dim_1600x900.png into the landing page (e.g., as a hero background/section background) using a public static asset reference, ensuring it renders correctly across mobile and desktop."
+        }
+      ]
+    }
+  ]
+}

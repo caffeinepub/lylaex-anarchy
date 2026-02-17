@@ -1,0 +1,6 @@
+{
+  "frontend/src/hooks/useServerStatus.ts": "React Query hook that fetches live Minecraft server status from the mcsrvstat.us API with automatic 45-second refresh intervals and proper error handling.",
+  "frontend/src/App.tsx": "Main landing page component displaying the Lylaex Anarchy server with live status, player count, server details (900 max players, CrossPlay, Bedrock port), Discord CTA button, and responsive layout with cafe/beige futuristic aesthetic.",
+  "frontend/src/index.css": "Global styles implementing a cafe/beige futuristic color palette using OKLCH color system with custom glass-card effects using direct CSS properties instead of @apply, subtle glow shadows, and pulse animations for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom font families (Inter, JetBrains Mono), enhanced border radius utilities, and refined spacing to support the cafe/beige futuristic design system."
+}

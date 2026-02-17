@@ -1,0 +1,134 @@
+{
+  "kind": "build_request",
+  "title": "Lylaex Anarchy server landing page with live status + Discord link",
+  "projectName": "Lylaex Anarchy",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a mobile-friendly landing page with the website header text \"Lylaex Anarchy\" and a coherent cafe/beige futuristic visual theme with a subtle glow effect applied consistently across the page.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "website header should be Lylaex Anarchy, make it mobile friendly",
+          "cafe / beige aesthetic but futuristic",
+          "slight glow."
+        ]
+      },
+      "acceptanceCriteria": [
+        "On mobile widths (~375px), the header and primary content fit without horizontal scrolling and remain readable.",
+        "The design uses a cafe/beige palette with futuristic styling cues (typography, surfaces, borders) and subtle glow accents (not overly bright).",
+        "The main page title/header displays exactly: \"Lylaex Anarchy\"."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Add a prominent Discord Server button labeled \"//lylaex\" that links to https://discord.gg/kSVqG6Pqfa and opens safely in a new tab.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Discord Server button with  //lylaex as name/button title with url https://discord.gg/kSVqG6Pqfa"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A visible button labeled exactly \"//lylaex\" is present on the landing page.",
+        "Clicking the button opens https://discord.gg/kSVqG6Pqfa in a new tab/window."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Display the server’s static details on the landing page: \"Up to 900 players\", \"CrossPlay Available\", and \"Bedrock port: 25246\".",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "up to 900 players",
+          "CrossPlay Available,",
+          "port for bedrock players is 25246"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The page shows all three details as readable text: up to 900 players, CrossPlay Available, and Bedrock port 25246."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Fetch and display live server status, player count, and online stats using the endpoint https://api.mcsrvstat.us/2/lylaex.pikz.online:25246, with appropriate loading and error states and periodic refresh.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "use live player count and online stats https://api.mcsrvstat.us/2/lylaex.pikz.online:25246 for end point"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The UI shows a loading state while the status request is in-flight.",
+        "If the API request fails, the UI shows an error state (without breaking the rest of the page).",
+        "When the API indicates the server is offline/unreachable, the UI clearly reflects an offline status.",
+        "When the API indicates online status, the UI displays live player count (online players) and relevant online stats provided by the API response.",
+        "The live stats automatically refresh on an interval (e.g., every 30–60 seconds) without requiring a page reload."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add a simple, polished layout structure optimized for quick scanning: hero/title area, live status panel, server details panel, and a clear call-to-action area containing the Discord button.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "make it mobile friendly"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The landing page content is grouped into clear sections (hero/title, live status, server details, call-to-action).",
+        "On desktop widths, sections use a balanced layout (e.g., cards/panels) without excessive whitespace; on mobile, they stack vertically."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Include any required generated images as static assets under frontend/public/assets/generated and use them in the landing page design.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "cafe / beige aesthetic but futuristic",
+          "slight glow."
+        ]
+      },
+      "acceptanceCriteria": [
+        "All generated images are placed in frontend/public/assets/generated.",
+        "The landing page references the generated assets directly from the public path and renders them correctly in the UI."
+      ]
+    }
+  ],
+  "constraints": [
+    "Frontend must remain within the provided stack: React + TypeScript, Tailwind, shadcn/ui composition, and React Query for data fetching/caching.",
+    "Do not edit files in frontend/src/components/ui or other immutable paths listed by the system; compose those components instead."
+  ],
+  "nonGoals": [
+    "User accounts or authentication flows (beyond any template defaults).",
+    "Backend persistence for stats (the live status should be fetched from the provided public API).",
+    "Real-time sockets/live chat.",
+    "Payments, shops, or donation flows."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Abstract cafe/beige futuristic background with subtle glow and soft grain (anarchy-hero-bg.dim_1600x900.png)"
+    ],
+    "edits": []
+  }
+}

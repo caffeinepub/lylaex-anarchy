@@ -1,0 +1,51 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-17T22:37:13.684Z",
+  "summary": "Landing page UI and live server-status fetching were added (React+TS, Tailwind, React Query) with a cafe/beige theme and a background image reference. However, the required generated image asset itself is not shown as added under the specified public assets path. Additionally, Internet Identity/auth-related hooks and backend actor scaffolding were added despite authentication being a non-goal.",
+  "missing_requirements": [
+    {
+      "id": "REQ-6",
+      "requirement": "Include any required generated images as static assets under frontend/public/assets/generated and use them in the landing page design.",
+      "reason": "The landing page references /assets/generated/anarchy-hero-bg.dim_1600x900.png, but the diff does not show the image file being added under frontend/public/assets/generated (only code files were added).",
+      "evidence": [
+        "frontend/src/App.tsx (references 'url(/assets/generated/anarchy-hero-bg.dim_1600x900.png)')",
+        "File diff summary (no added file under frontend/public/assets/generated)"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Internet Identity authentication context/provider and identity-based actor creation/invalidation logic.",
+      "reason": "BuildRequest explicitly lists user accounts/authentication flows as non-goals; these additions implement an auth framework and identity-aware backend actor handling that are not requested for the landing page requirements.",
+      "evidence": [
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/hooks/useActor.ts",
+        "frontend/src/main.tsx (wraps app with InternetIdentityProvider)"
+      ]
+    },
+    {
+      "description": "Backend canister/actor stub added (Motoko backend/main.mo).",
+      "reason": "BuildRequest focuses on a frontend landing page fetching live status from a public API with no backend persistence; adding a backend actor is not requested by any REQ and appears unrelated to the landing page feature set.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useServerStatus.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no implemented functionality.",
+  "feature_evidence.json": "JSON report mapping features to source files, components, and test IDs for the project.",
+  "frontend-file-summaries.txt": "Prewritten summaries describing key frontend files and their roles in styling, layout, and server-status fetching.",
+  "frontend/index.css": "Tailwind base file defining theme variables for light/dark modes and applying global background and text colors.",
+  "frontend/index.html": "HTML entry point setting up the root div and loading the main React script.",
+  "frontend/src/App.tsx": "Main UI component rendering the landing page with hero section, live server status, player info, and themed layout.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and manages a backend actor instance based on the current Internet Identity.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Context and hooks for managing Internet Identity authentication, login state, and stored identities.",
+  "frontend/src/hooks/useServerStatus.ts": "React Query hook that polls the Minecraft server status API with retries and refresh intervals.",
+  "frontend/src/index.css": "Global Tailwind-based theme styles defining the cafe/beige futuristic palette and custom glow effects.",
+  "frontend/src/main.tsx": "React entry point initializing providers for React Query and Internet Identity before rendering the app.",
+  "frontend/tailwind.config.js": "Configures Tailwind with custom colors, typography, container settings, animations, and plugins for a themed UI.",
+  "project_state.json": "Defines the project's state, requirements, features, and design constraints for a mobile-friendly Minecraft server website."
+}

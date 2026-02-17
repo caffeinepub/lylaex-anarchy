@@ -1,0 +1,115 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-mobile-friendly-landing-page-with-the-website-header-text-lylaex-anarchy-and-a-coherent-cafe-beige-futuristic-visual-theme-with-a-subtle-glow-effect-applied-consistently-across-the-page",
+      "featureTitle": "Create a mobile-friendly landing page with the website header text \"Lylaex Anarchy\" and a coherent cafe/beige futuristic visual theme with a subtle glow effect applied consistently across the page.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-prominent-discord-server-button-labeled-lylaex-that-links-to-https-discord-gg-ksvqg6pqfa-and-opens-safely-in-a-new-tab",
+      "featureTitle": "Add a prominent Discord Server button labeled \"//lylaex\" that links to https://discord.gg/kSVqG6Pqfa and opens safely in a new tab.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-display-the-server-s-static-details-on-the-landing-page-up-to-900-players-crossplay-available-and-bedrock-port-25246",
+      "featureTitle": "Display the server’s static details on the landing page: \"Up to 900 players\", \"CrossPlay Available\", and \"Bedrock port: 25246\".",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-fetch-and-display-live-server-status-player-count-and-online-stats-using-the-endpoint-https-api-mcsrvstat-us-2-lylaex-pikz-online-25246-with-appropriate-loading-and-error-states-and-periodic-refresh",
+      "featureTitle": "Fetch and display live server status, player count, and online stats using the endpoint https://api.mcsrvstat.us/2/lylaex.pikz.online:25246, with appropriate loading and error states and periodic refresh.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/hooks/useServerStatus.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-simple-polished-layout-structure-optimized-for-quick-scanning-hero-title-area-live-status-panel-server-details-panel-and-a-clear-call-to-action-area-containing-the-discord-button",
+      "featureTitle": "Add a simple, polished layout structure optimized for quick scanning: hero/title area, live status panel, server details panel, and a clear call-to-action area containing the Discord button.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-include-any-required-generated-images-as-static-assets-under-frontend-public-assets-generated-and-use-them-in-the-landing-page-design",
+      "featureTitle": "Include any required generated images as static assets under frontend/public/assets/generated and use them in the landing page design.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

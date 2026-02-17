@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Build a mobile-friendly website for the \"Lylaex Anarchy\" Minecraft server showcasing server info (up to 900 players, CrossPlay, Bedrock port 25246) with a cafe/beige futuristic aesthetic and live player/online stats from the provided API endpoint, plus a Discord button.",
+  "architectural_notes": [
+    "Use https://api.mcsrvstat.us/2/lylaex.pikz.online:25246 as the endpoint for live server status/player stats."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Abstract cafe/beige futuristic background with subtle glow and soft grain (anarchy-hero-bg.dim_1600x900.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-mobile-friendly-landing-page-with-the-website-header-text-lylaex-anarchy-and-a-coherent-cafe-beige-futuristic-visual-theme-with-a-subtle-glow-effect-applied-consistently-across-the-page",
+      "title": "Create a mobile-friendly landing page with the website header text \"Lylaex Anarchy\" and a coherent cafe/beige futuristic visual theme with a subtle glow effect applied consistently across the page.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-prominent-discord-server-button-labeled-lylaex-that-links-to-https-discord-gg-ksvqg6pqfa-and-opens-safely-in-a-new-tab",
+      "title": "Add a prominent Discord Server button labeled \"//lylaex\" that links to https://discord.gg/kSVqG6Pqfa and opens safely in a new tab.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-the-server-s-static-details-on-the-landing-page-up-to-900-players-crossplay-available-and-bedrock-port-25246",
+      "title": "Display the server’s static details on the landing page: \"Up to 900 players\", \"CrossPlay Available\", and \"Bedrock port: 25246\".",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fetch-and-display-live-server-status-player-count-and-online-stats-using-the-endpoint-https-api-mcsrvstat-us-2-lylaex-pikz-online-25246-with-appropriate-loading-and-error-states-and-periodic-refresh",
+      "title": "Fetch and display live server status, player count, and online stats using the endpoint https://api.mcsrvstat.us/2/lylaex.pikz.online:25246, with appropriate loading and error states and periodic refresh.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-simple-polished-layout-structure-optimized-for-quick-scanning-hero-title-area-live-status-panel-server-details-panel-and-a-clear-call-to-action-area-containing-the-discord-button",
+      "title": "Add a simple, polished layout structure optimized for quick scanning: hero/title area, live status panel, server details panel, and a clear call-to-action area containing the Discord button.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-include-any-required-generated-images-as-static-assets-under-frontend-public-assets-generated-and-use-them-in-the-landing-page-design",
+      "title": "Include any required generated images as static assets under frontend/public/assets/generated and use them in the landing page design.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a mobile-friendly website header/title: \"Lylaex Anarchy\" with cafe/beige futuristic aesthetic, slight glow",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add Discord Server button titled \"//lylaex\" linking to https://discord.gg/kSVqG6Pqfa",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Display live player count/online stats using endpoint https://api.mcsrvstat.us/2/lylaex.pikz.online:25246",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Show server details on site: up to 900 players, CrossPlay available, Bedrock port 25246",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Lylaex Anarchy",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
